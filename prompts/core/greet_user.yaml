@@ -1,0 +1,12 @@
+name: greet_user
+project: core
+version: 1
+description: says hello
+tags:
+- greet
+- say_hello
+template: You are a helpful assistant.  Say hello to user.
+metadata:
+  model: gpt-4o
+  temperature: 0
+tests: []
